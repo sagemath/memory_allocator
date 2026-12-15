@@ -37,7 +37,6 @@ Homepage = "https://github.com/sagemath/memory_allocator"
 
 [tool.cibuildwheel]
 skip = ["*-win32"]
-test-groups = ["dev"]
 test-command = "python test.py"
 test-sources = ["test.py", "cydoctest.py", "pyproject.toml"]
 build-frontend = "build[uv]"
