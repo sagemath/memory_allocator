@@ -25,29 +25,3 @@ its build backend. A typical editable install looks like:
 ```shell
   python -m pip install -e .
 ```
-
-# Changelog
-
-## 0.1.5
-- Migrate build system to Meson.
-- Require Python >= 3.12.
-
-
-## 0.1.4
-
-- Modernize Python metadata, require Python >= 3.8.
-  [#9](https://github.com/sagemath/memory_allocator/pull/9) by @mkoeppe
-- Add missing `noexcept` clauses for Cython 3
-  [#8](https://github.com/sagemath/memory_allocator/pull/8) by @tornaria
-
-## 0.1.3
-
-- Python 3.11 compatible.
-
-## 0.1.2
-
-- Provide wheels build by github actions.
-
-## 0.1.1
-
-- Fixed doctests on 32bit systems.
