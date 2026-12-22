@@ -24,6 +24,7 @@ extensions = {
 
 src = include_directories('src/memory_allocator')
 foreach name, pyx : extensions
+    py.install_sources(pyx, subdir: 'memory_allocator')
     py.extension_module(name,
         pyx,
         include_directories: [src],
